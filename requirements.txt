@@ -1,0 +1,6 @@
+gymnasium==1.4.0
+matplotlib==3.11.2
+nesylink @ git+https://github.com/CrazyJassBread/nesylink.git@036df78f7d6981000444f1e889f21435854e352a
+numpy==2.4.6
+PyYAML==6.0.4
+torch==2.15.0

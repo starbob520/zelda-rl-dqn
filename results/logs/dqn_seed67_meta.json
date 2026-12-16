@@ -1,0 +1,24 @@
+{
+  "algo": "dqn",
+  "seed": 67,
+  "num_episodes": 400,
+  "total_steps": 44921,
+  "train_time_sec": 42.35,
+  "hardware": "CPU (arm64, Darwin)",
+  "obs_dim": 112,
+  "n_actions": 7,
+  "dqn_cfg": {
+    "double_dqn": false,
+    "num_episodes": 400,
+    "gamma": 0.99,
+    "lr": 0.001,
+    "batch_size": 64,
+    "buffer_size": 40000,
+    "min_buffer_size": 1000,
+    "target_update_freq": 500,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay_steps": 20000,
+    "hidden_dim": 128
+  }
+}

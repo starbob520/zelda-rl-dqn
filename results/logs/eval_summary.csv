@@ -1,0 +1,4 @@
+method,seeds,eval_episodes_total,eval_return_mean,eval_return_std,win_rate_pct,mean_ep_steps,episodes_to_threshold,train_time_sec_mean,hardware
+Baseline Aleatorio,3,30,-1.48,14.88,0.0,125.0,N/A,0.0,"CPU (arm64, Darwin)"
+DQN,3,90,34.28,49.5,33.3,96.7,97.0 (3/3 semillas),38.2,"CPU (arm64, Darwin)"
+Double DQN,3,90,89.58,0.6,100.0,43.7,110.0 (3/3 semillas),37.5,"CPU (arm64, Darwin)"

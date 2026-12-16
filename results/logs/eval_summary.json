@@ -1,0 +1,48 @@
+{
+  "eval_episodes_per_seed": 30,
+  "seeds": [
+    42,
+    67,
+    325
+  ],
+  "sample_efficiency_threshold": 50.0,
+  "moving_avg_window": 20,
+  "results": [
+    {
+      "method": "Baseline Aleatorio",
+      "seeds": 3,
+      "eval_episodes_total": 30,
+      "eval_return_mean": -1.48,
+      "eval_return_std": 14.88,
+      "win_rate_pct": 0.0,
+      "mean_ep_steps": 125.0,
+      "episodes_to_threshold": "N/A",
+      "train_time_sec_mean": 0.0,
+      "hardware": "CPU (arm64, Darwin)"
+    },
+    {
+      "method": "DQN",
+      "seeds": 3,
+      "eval_episodes_total": 90,
+      "eval_return_mean": 34.28,
+      "eval_return_std": 49.5,
+      "win_rate_pct": 33.3,
+      "mean_ep_steps": 96.7,
+      "episodes_to_threshold": "97.0 (3/3 semillas)",
+      "train_time_sec_mean": 38.2,
+      "hardware": "CPU (arm64, Darwin)"
+    },
+    {
+      "method": "Double DQN",
+      "seeds": 3,
+      "eval_episodes_total": 90,
+      "eval_return_mean": 89.58,
+      "eval_return_std": 0.6,
+      "win_rate_pct": 100.0,
+      "mean_ep_steps": 43.7,
+      "episodes_to_threshold": "110.0 (3/3 semillas)",
+      "train_time_sec_mean": 37.5,
+      "hardware": "CPU (arm64, Darwin)"
+    }
+  ]
+}

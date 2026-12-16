@@ -1,0 +1,1861 @@
+{
+  "summary": {
+    "mode": "dqn_agent",
+    "seed": 42,
+    "total_steps": 45,
+    "total_reward": 88.8736,
+    "won": true,
+    "dead": false,
+    "terminal_reason": "world_completed",
+    "final_hp": 5,
+    "monsters_remaining": 0,
+    "chests_remaining": 0,
+    "keys_collected": 1,
+    "unique_tiles_visited": 12,
+    "stuck_steps": 34,
+    "oscillation_steps": 0,
+    "action_distribution": {
+      "LEFT": 29,
+      "UP": 5,
+      "SWORD": 3,
+      "DOWN": 8
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.2214,
+        "UP": 48.6558,
+        "DOWN": 48.2869,
+        "LEFT": 48.9896,
+        "RIGHT": 48.0471,
+        "SWORD": 48.2346,
+        "SHIELD": 48.2505
+      },
+      "reward": 0.5165,
+      "cumulative_reward": 0.5165,
+      "player_tile": [
+        7,
+        3
+      ],
+      "player_px": [
+        108.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 2,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.2458,
+        "UP": 48.7078,
+        "DOWN": 48.3964,
+        "LEFT": 48.9916,
+        "RIGHT": 48.2129,
+        "SWORD": 48.2247,
+        "SHIELD": 48.2916
+      },
+      "reward": 0.5181,
+      "cumulative_reward": 1.0347,
+      "player_tile": [
+        7,
+        3
+      ],
+      "player_px": [
+        104.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 3,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.1953,
+        "UP": 48.6808,
+        "DOWN": 48.3354,
+        "LEFT": 48.9394,
+        "RIGHT": 48.2013,
+        "SWORD": 48.1679,
+        "SHIELD": 48.2284
+      },
+      "reward": 0.5199,
+      "cumulative_reward": 1.5546,
+      "player_tile": [
+        6,
+        3
+      ],
+      "player_px": [
+        100.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 4,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.2635,
+        "UP": 48.8135,
+        "DOWN": 48.4351,
+        "LEFT": 49.0612,
+        "RIGHT": 48.3172,
+        "SWORD": 48.3893,
+        "SHIELD": 48.3351
+      },
+      "reward": 0.522,
+      "cumulative_reward": 2.0766,
+      "player_tile": [
+        6,
+        3
+      ],
+      "player_px": [
+        96.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 5,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.3937,
+        "UP": 48.9664,
+        "DOWN": 48.4886,
+        "LEFT": 49.1637,
+        "RIGHT": 48.4255,
+        "SWORD": 48.5055,
+        "SHIELD": 48.453
+      },
+      "reward": 0.5243,
+      "cumulative_reward": 2.6009,
+      "player_tile": [
+        6,
+        3
+      ],
+      "player_px": [
+        92.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 6,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.3796,
+        "UP": 49.0063,
+        "DOWN": 48.3839,
+        "LEFT": 49.1478,
+        "RIGHT": 48.2057,
+        "SWORD": 48.476,
+        "SHIELD": 48.3597
+      },
+      "reward": 0.527,
+      "cumulative_reward": 3.128,
+      "player_tile": [
+        6,
+        3
+      ],
+      "player_px": [
+        88.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 7,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.3798,
+        "UP": 49.066,
+        "DOWN": 48.2702,
+        "LEFT": 49.121,
+        "RIGHT": 48.1584,
+        "SWORD": 48.4694,
+        "SHIELD": 48.3389
+      },
+      "reward": 0.5302,
+      "cumulative_reward": 3.6582,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        84.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 8,
+      "action": 1,
+      "action_name": "UP",
+      "q_values": {
+        "NOOP": 48.3761,
+        "UP": 49.102,
+        "DOWN": 48.1302,
+        "LEFT": 48.9853,
+        "RIGHT": 48.0538,
+        "SWORD": 48.5141,
+        "SHIELD": 48.3547
+      },
+      "reward": 0.5237,
+      "cumulative_reward": 4.1818,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        84.0,
+        44.0
+      ],
+      "facing": "up",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 9,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 48.4585,
+        "UP": 49.0369,
+        "DOWN": 48.0662,
+        "LEFT": 49.1959,
+        "RIGHT": 48.2269,
+        "SWORD": 48.6043,
+        "SHIELD": 48.4487
+      },
+      "reward": 0.5208,
+      "cumulative_reward": 4.7026,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        80.0,
+        44.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 10,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 49.0176,
+        "UP": 49.2842,
+        "DOWN": 48.4186,
+        "LEFT": 49.541,
+        "RIGHT": 48.5045,
+        "SWORD": 49.1987,
+        "SHIELD": 48.8945
+      },
+      "reward": 0.5251,
+      "cumulative_reward": 5.2277,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        76.0,
+        44.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 11,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 49.0584,
+        "UP": 49.1214,
+        "DOWN": 48.3818,
+        "LEFT": 49.4701,
+        "RIGHT": 48.5327,
+        "SWORD": 49.4383,
+        "SHIELD": 48.938
+      },
+      "reward": 0.5309,
+      "cumulative_reward": 5.7586,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        72.0,
+        44.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 2,
+        "prev_monster_hp_total": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 12,
+      "action": 5,
+      "action_name": "SWORD",
+      "q_values": {
+        "NOOP": 49.4194,
+        "UP": 48.7102,
+        "DOWN": 48.0935,
+        "LEFT": 48.7754,
+        "RIGHT": 48.081,
+        "SWORD": 50.0733,
+        "SHIELD": 49.3998
+      },
+      "reward": 4.92,
+      "cumulative_reward": 10.6786,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        72.0,
+        44.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monster_hit": 1,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 1,
+        "prev_monster_hp_total": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 13,
+      "action": 1,
+      "action_name": "UP",
+      "q_values": {
+        "NOOP": 44.0687,
+        "UP": 44.7936,
+        "DOWN": 43.7599,
+        "LEFT": 44.7914,
+        "RIGHT": 43.5526,
+        "SWORD": 44.2804,
+        "SHIELD": 44.0578
+      },
+      "reward": 0.295,
+      "cumulative_reward": 10.9736,
+      "player_tile": [
+        5,
+        3
+      ],
+      "player_px": [
+        72.0,
+        40.0
+      ],
+      "facing": "up",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 1,
+        "prev_monster_hp_total": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 14,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 44.1289,
+        "UP": 44.6273,
+        "DOWN": 43.8966,
+        "LEFT": 45.1254,
+        "RIGHT": 43.7039,
+        "SWORD": 44.3761,
+        "SHIELD": 44.1575
+      },
+      "reward": 0.295,
+      "cumulative_reward": 11.2686,
+      "player_tile": [
+        4,
+        3
+      ],
+      "player_px": [
+        68.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 1,
+        "prev_monster_hp_total": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 15,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 44.2996,
+        "UP": 44.9071,
+        "DOWN": 44.3331,
+        "LEFT": 45.0859,
+        "RIGHT": 44.04,
+        "SWORD": 44.7159,
+        "SHIELD": 44.4377
+      },
+      "reward": 0.295,
+      "cumulative_reward": 11.5636,
+      "player_tile": [
+        4,
+        3
+      ],
+      "player_px": [
+        64.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 1,
+        "prev_monster_hp_total": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 16,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 44.5096,
+        "UP": 45.1165,
+        "DOWN": 44.391,
+        "LEFT": 45.3433,
+        "RIGHT": 44.1791,
+        "SWORD": 45.0074,
+        "SHIELD": 44.656
+      },
+      "reward": 0.295,
+      "cumulative_reward": 11.8586,
+      "player_tile": [
+        4,
+        3
+      ],
+      "player_px": [
+        60.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 1,
+        "prev_monster_hp_total": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 17,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 44.7271,
+        "UP": 45.3181,
+        "DOWN": 44.4861,
+        "LEFT": 45.5978,
+        "RIGHT": 44.3191,
+        "SWORD": 45.3137,
+        "SHIELD": 44.8846
+      },
+      "reward": 0.295,
+      "cumulative_reward": 12.1536,
+      "player_tile": [
+        4,
+        3
+      ],
+      "player_px": [
+        56.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 1,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "monsters_remaining": 1,
+        "prev_monsters_remaining": 1,
+        "active_monsters": 1,
+        "prev_active_monsters": 1,
+        "monster_hp_total": 1,
+        "prev_monster_hp_total": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 18,
+      "action": 5,
+      "action_name": "SWORD",
+      "q_values": {
+        "NOOP": 45.3296,
+        "UP": 44.4107,
+        "DOWN": 44.5825,
+        "LEFT": 45.4558,
+        "RIGHT": 44.3599,
+        "SWORD": 46.0659,
+        "SHIELD": 45.363
+      },
+      "reward": 19.92,
+      "cumulative_reward": 32.0736,
+      "player_tile": [
+        4,
+        3
+      ],
+      "player_px": [
+        56.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 0,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "monster_hit": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 19,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 25.7271,
+        "UP": 25.4512,
+        "DOWN": 25.9516,
+        "LEFT": 26.1832,
+        "RIGHT": 25.453,
+        "SWORD": 25.758,
+        "SHIELD": 25.8064
+      },
+      "reward": 0.295,
+      "cumulative_reward": 32.3686,
+      "player_tile": [
+        3,
+        3
+      ],
+      "player_px": [
+        52.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 0,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 20,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 25.6047,
+        "UP": 25.3089,
+        "DOWN": 25.7939,
+        "LEFT": 26.157,
+        "RIGHT": 25.3809,
+        "SWORD": 25.6509,
+        "SHIELD": 25.6904
+      },
+      "reward": 0.295,
+      "cumulative_reward": 32.6636,
+      "player_tile": [
+        3,
+        3
+      ],
+      "player_px": [
+        48.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 0,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 21,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 25.5472,
+        "UP": 25.2402,
+        "DOWN": 25.7236,
+        "LEFT": 26.1121,
+        "RIGHT": 25.3326,
+        "SWORD": 25.5998,
+        "SHIELD": 25.6391
+      },
+      "reward": 0.295,
+      "cumulative_reward": 32.9586,
+      "player_tile": [
+        3,
+        3
+      ],
+      "player_px": [
+        44.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 0,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 22,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 25.4897,
+        "UP": 25.1716,
+        "DOWN": 25.6533,
+        "LEFT": 26.0671,
+        "RIGHT": 25.2843,
+        "SWORD": 25.5487,
+        "SHIELD": 25.5877
+      },
+      "reward": 0.295,
+      "cumulative_reward": 33.2536,
+      "player_tile": [
+        3,
+        3
+      ],
+      "player_px": [
+        40.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 0,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 23,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 25.4322,
+        "UP": 25.103,
+        "DOWN": 25.5831,
+        "LEFT": 26.0221,
+        "RIGHT": 25.2359,
+        "SWORD": 25.4976,
+        "SHIELD": 25.5364
+      },
+      "reward": 0.295,
+      "cumulative_reward": 33.5486,
+      "player_tile": [
+        2,
+        3
+      ],
+      "player_px": [
+        36.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 0,
+      "monsters_remaining": 0,
+      "chests_remaining": 1,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 24,
+      "action": 5,
+      "action_name": "SWORD",
+      "q_values": {
+        "NOOP": 25.4932,
+        "UP": 25.3058,
+        "DOWN": 25.7213,
+        "LEFT": 25.9456,
+        "RIGHT": 25.2172,
+        "SWORD": 26.137,
+        "SHIELD": 25.7074
+      },
+      "reward": 24.92,
+      "cumulative_reward": 58.4686,
+      "player_tile": [
+        2,
+        3
+      ],
+      "player_px": [
+        36.0,
+        40.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1,
+        "monster_hit": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 25,
+      "action": 1,
+      "action_name": "UP",
+      "q_values": {
+        "NOOP": 0.6459,
+        "UP": 0.8751,
+        "DOWN": 0.6756,
+        "LEFT": 0.7108,
+        "RIGHT": 0.5871,
+        "SWORD": 0.6019,
+        "SHIELD": 0.645
+      },
+      "reward": -0.455,
+      "cumulative_reward": 58.0136,
+      "player_tile": [
+        2,
+        2
+      ],
+      "player_px": [
+        36.0,
+        36.0
+      ],
+      "facing": "up",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 26,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 0.9754,
+        "UP": 1.0843,
+        "DOWN": 0.954,
+        "LEFT": 1.1644,
+        "RIGHT": 0.9628,
+        "SWORD": 0.9434,
+        "SHIELD": 0.996
+      },
+      "reward": 0.295,
+      "cumulative_reward": 58.3086,
+      "player_tile": [
+        2,
+        2
+      ],
+      "player_px": [
+        32.0,
+        36.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 27,
+      "action": 1,
+      "action_name": "UP",
+      "q_values": {
+        "NOOP": 0.7658,
+        "UP": 0.9099,
+        "DOWN": 0.8414,
+        "LEFT": 0.9046,
+        "RIGHT": 0.733,
+        "SWORD": 0.7199,
+        "SHIELD": 0.7871
+      },
+      "reward": -0.455,
+      "cumulative_reward": 57.8536,
+      "player_tile": [
+        2,
+        2
+      ],
+      "player_px": [
+        32.0,
+        32.0
+      ],
+      "facing": "up",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 28,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 1.1274,
+        "UP": 1.272,
+        "DOWN": 1.0323,
+        "LEFT": 1.3297,
+        "RIGHT": 1.1241,
+        "SWORD": 1.0937,
+        "SHIELD": 1.1531
+      },
+      "reward": 0.295,
+      "cumulative_reward": 58.1486,
+      "player_tile": [
+        2,
+        2
+      ],
+      "player_px": [
+        28.0,
+        32.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 29,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 0.9237,
+        "UP": 1.0491,
+        "DOWN": 0.9016,
+        "LEFT": 1.075,
+        "RIGHT": 0.9137,
+        "SWORD": 0.8824,
+        "SHIELD": 0.9462
+      },
+      "reward": 0.295,
+      "cumulative_reward": 58.4436,
+      "player_tile": [
+        2,
+        2
+      ],
+      "player_px": [
+        24.0,
+        32.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 30,
+      "action": 1,
+      "action_name": "UP",
+      "q_values": {
+        "NOOP": 0.7355,
+        "UP": 0.8546,
+        "DOWN": 0.7593,
+        "LEFT": 0.8496,
+        "RIGHT": 0.6952,
+        "SWORD": 0.687,
+        "SHIELD": 0.7559
+      },
+      "reward": -0.455,
+      "cumulative_reward": 57.9886,
+      "player_tile": [
+        2,
+        2
+      ],
+      "player_px": [
+        24.0,
+        28.0
+      ],
+      "facing": "up",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 31,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 1.0803,
+        "UP": 1.191,
+        "DOWN": 0.9916,
+        "LEFT": 1.2781,
+        "RIGHT": 1.0687,
+        "SWORD": 1.056,
+        "SHIELD": 1.109
+      },
+      "reward": 0.295,
+      "cumulative_reward": 58.2836,
+      "player_tile": [
+        1,
+        2
+      ],
+      "player_px": [
+        20.0,
+        28.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 32,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 0.7073,
+        "UP": 0.6667,
+        "DOWN": 0.7378,
+        "LEFT": 0.9151,
+        "RIGHT": 0.6974,
+        "SWORD": 0.6854,
+        "SHIELD": 0.7293
+      },
+      "reward": 0.295,
+      "cumulative_reward": 58.5786,
+      "player_tile": [
+        1,
+        2
+      ],
+      "player_px": [
+        16.0,
+        28.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 33,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 0.3544,
+        "UP": 0.3488,
+        "DOWN": 0.4469,
+        "LEFT": 0.573,
+        "RIGHT": 0.3456,
+        "SWORD": 0.3358,
+        "SHIELD": 0.3926
+      },
+      "reward": 0.295,
+      "cumulative_reward": 58.8736,
+      "player_tile": [
+        1,
+        2
+      ],
+      "player_px": [
+        12.0,
+        28.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 34,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 0.0404,
+        "UP": 0.0694,
+        "DOWN": 0.1925,
+        "LEFT": 0.2703,
+        "RIGHT": 0.0501,
+        "SWORD": 0.0334,
+        "SHIELD": 0.0876
+      },
+      "reward": 0.295,
+      "cumulative_reward": 59.1686,
+      "player_tile": [
+        1,
+        2
+      ],
+      "player_px": [
+        8.0,
+        28.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 35,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": -0.296,
+        "UP": -0.1905,
+        "DOWN": -0.0366,
+        "LEFT": -0.0942,
+        "RIGHT": -0.2345,
+        "SWORD": -0.2703,
+        "SHIELD": -0.2334
+      },
+      "reward": 0.295,
+      "cumulative_reward": 59.4636,
+      "player_tile": [
+        1,
+        2
+      ],
+      "player_px": [
+        8.0,
+        32.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 36,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": -0.602,
+        "UP": -0.4916,
+        "DOWN": -0.4251,
+        "LEFT": -0.2689,
+        "RIGHT": -0.4921,
+        "SWORD": -0.501,
+        "SHIELD": -0.5309
+      },
+      "reward": 0.295,
+      "cumulative_reward": 59.7586,
+      "player_tile": [
+        0,
+        2
+      ],
+      "player_px": [
+        4.0,
+        32.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 37,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": -0.7476,
+        "UP": -0.7224,
+        "DOWN": -0.424,
+        "LEFT": -0.6424,
+        "RIGHT": -0.7689,
+        "SWORD": -0.716,
+        "SHIELD": -0.7232
+      },
+      "reward": -0.18,
+      "cumulative_reward": 59.5786,
+      "player_tile": [
+        0,
+        2
+      ],
+      "player_px": [
+        4.0,
+        32.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1,
+        "invalid_action": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 38,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": -0.7096,
+        "UP": -0.6417,
+        "DOWN": -0.5729,
+        "LEFT": -0.4851,
+        "RIGHT": -0.7201,
+        "SWORD": -0.6105,
+        "SHIELD": -0.6692
+      },
+      "reward": 0.295,
+      "cumulative_reward": 59.8736,
+      "player_tile": [
+        0,
+        2
+      ],
+      "player_px": [
+        0.0,
+        32.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 39,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": -0.9867,
+        "UP": -0.9209,
+        "DOWN": -0.5525,
+        "LEFT": -0.9361,
+        "RIGHT": -0.9888,
+        "SWORD": -0.9198,
+        "SHIELD": -0.9515
+      },
+      "reward": 0.295,
+      "cumulative_reward": 60.1686,
+      "player_tile": [
+        0,
+        2
+      ],
+      "player_px": [
+        0.0,
+        36.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 40,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": -0.8136,
+        "UP": -0.9174,
+        "DOWN": -0.5096,
+        "LEFT": -0.7666,
+        "RIGHT": -0.9162,
+        "SWORD": -0.6159,
+        "SHIELD": -0.7978
+      },
+      "reward": -0.455,
+      "cumulative_reward": 59.7136,
+      "player_tile": [
+        0,
+        3
+      ],
+      "player_px": [
+        0.0,
+        40.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1,
+        "player_tile_changed": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 41,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": -0.3053,
+        "UP": -0.3164,
+        "DOWN": 0.286,
+        "LEFT": -0.5995,
+        "RIGHT": -0.4663,
+        "SWORD": -0.1514,
+        "SHIELD": -0.3427
+      },
+      "reward": 0.295,
+      "cumulative_reward": 60.0086,
+      "player_tile": [
+        0,
+        3
+      ],
+      "player_px": [
+        0.0,
+        44.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 42,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": -0.0707,
+        "UP": -0.3337,
+        "DOWN": 0.61,
+        "LEFT": -0.4846,
+        "RIGHT": -0.3139,
+        "SWORD": 0.1277,
+        "SHIELD": -0.155
+      },
+      "reward": 0.295,
+      "cumulative_reward": 60.3036,
+      "player_tile": [
+        0,
+        3
+      ],
+      "player_px": [
+        0.0,
+        48.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 43,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": 0.3489,
+        "UP": -0.1735,
+        "DOWN": 1.0853,
+        "LEFT": -0.1565,
+        "RIGHT": 0.0347,
+        "SWORD": 0.5627,
+        "SHIELD": 0.2091
+      },
+      "reward": 0.295,
+      "cumulative_reward": 60.5986,
+      "player_tile": [
+        0,
+        3
+      ],
+      "player_px": [
+        0.0,
+        52.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 44,
+      "action": 2,
+      "action_name": "DOWN",
+      "q_values": {
+        "NOOP": 1.0256,
+        "UP": 0.4807,
+        "DOWN": 1.8429,
+        "LEFT": 1.0855,
+        "RIGHT": 0.7078,
+        "SWORD": 1.2304,
+        "SHIELD": 0.8426
+      },
+      "reward": 0.295,
+      "cumulative_reward": 60.8936,
+      "player_tile": [
+        0,
+        4
+      ],
+      "player_px": [
+        0.0,
+        56.0
+      ],
+      "facing": "down",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1,
+        "player_tile_changed": 1
+      },
+      "terminated": false,
+      "truncated": false
+    },
+    {
+      "step": 45,
+      "action": 3,
+      "action_name": "LEFT",
+      "q_values": {
+        "NOOP": 3.8456,
+        "UP": 3.5723,
+        "DOWN": 4.7196,
+        "LEFT": 6.7867,
+        "RIGHT": 3.6098,
+        "SWORD": 3.9984,
+        "SHIELD": 3.513
+      },
+      "reward": 27.98,
+      "cumulative_reward": 88.8736,
+      "player_tile": [
+        8,
+        3
+      ],
+      "player_px": [
+        128.0,
+        48.0
+      ],
+      "facing": "left",
+      "hp": 5,
+      "keys": 1,
+      "monsters_remaining": 0,
+      "chests_remaining": 0,
+      "active_signals": {
+        "step": 1,
+        "hp": 5,
+        "prev_hp": 5,
+        "gold": 2,
+        "prev_gold": 2,
+        "keys": 1,
+        "prev_keys": 1,
+        "player_tile_changed": 1,
+        "invalid_action": 1,
+        "room_changed": 1,
+        "world_completed": 1,
+        "engine_terminated": 1,
+        "exit_reached": 1,
+        "environment_completed": 1
+      },
+      "terminated": true,
+      "truncated": false
+    }
+  ]
+}
