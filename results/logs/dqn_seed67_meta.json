@@ -3,7 +3,7 @@
   "seed": 67,
   "num_episodes": 400,
   "total_steps": 44921,
-  "train_time_sec": 42.35,
+  "train_time_sec": 44.95,
   "hardware": "CPU (arm64, Darwin)",
   "obs_dim": 112,
   "n_actions": 7,

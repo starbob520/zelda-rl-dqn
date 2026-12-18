@@ -1,0 +1,18 @@
+{
+  "algo": "q_learning",
+  "seed": 67,
+  "num_episodes": 400,
+  "total_steps": 49831,
+  "train_time_sec": 14.14,
+  "hardware": "CPU (arm64, Darwin)",
+  "n_actions": 7,
+  "q_table_states": 121,
+  "q_learning_cfg": {
+    "num_episodes": 400,
+    "alpha": 0.2,
+    "gamma": 0.99,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay_steps": 15000
+  }
+}

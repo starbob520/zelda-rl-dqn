@@ -21,6 +21,18 @@
       "hardware": "CPU (arm64, Darwin)"
     },
     {
+      "method": "Q-Learning",
+      "seeds": 3,
+      "eval_episodes_total": 90,
+      "eval_return_mean": 35.35,
+      "eval_return_std": 14.86,
+      "win_rate_pct": 0.0,
+      "mean_ep_steps": 125.0,
+      "episodes_to_threshold": "221.0 (3/3 semillas)",
+      "train_time_sec_mean": 14.8,
+      "hardware": "CPU (arm64, Darwin)"
+    },
+    {
       "method": "DQN",
       "seeds": 3,
       "eval_episodes_total": 90,
@@ -29,7 +41,7 @@
       "win_rate_pct": 33.3,
       "mean_ep_steps": 96.7,
       "episodes_to_threshold": "97.0 (3/3 semillas)",
-      "train_time_sec_mean": 38.2,
+      "train_time_sec_mean": 40.1,
       "hardware": "CPU (arm64, Darwin)"
     },
     {
@@ -41,7 +53,7 @@
       "win_rate_pct": 100.0,
       "mean_ep_steps": 43.7,
       "episodes_to_threshold": "110.0 (3/3 semillas)",
-      "train_time_sec_mean": 37.5,
+      "train_time_sec_mean": 41.6,
       "hardware": "CPU (arm64, Darwin)"
     }
   ]

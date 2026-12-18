@@ -16,11 +16,18 @@ import nesylink
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from src.utils.wrappers import Task2RewardWrapper
-from src.utils.obs import flatten_obs
+from src.utils.obs import flatten_obs, discretize_obs
 from src.agents.dqn import DQNAgent
+from src.agents.q_learning import QLearningAgent
 
 
-def evaluate_policy(env, agent=None, num_episodes: int = 30, eval_seed_base: int = 10000):
+def evaluate_policy(
+    env,
+    agent=None,
+    num_episodes: int = 30,
+    eval_seed_base: int = 10000,
+    obs_fn=flatten_obs,
+):
     """Evalúa un agente en modo voraz (epsilon=0) o aleatorio si agent es None."""
     returns = []
     wins = []
@@ -31,7 +38,7 @@ def evaluate_policy(env, agent=None, num_episodes: int = 30, eval_seed_base: int
         ep_seed = eval_seed_base + ep
         rng = np.random.default_rng(ep_seed)
         obs, info = env.reset(seed=ep_seed)
-        state = flatten_obs(obs)
+        state = obs_fn(obs)
         done = False
         ep_reward = 0.0
         steps = 0
@@ -43,7 +50,7 @@ def evaluate_policy(env, agent=None, num_episodes: int = 30, eval_seed_base: int
                 action = agent.select_action(state, eval_mode=True)
 
             obs, reward, terminated, truncated, info = env.step(action)
-            state = flatten_obs(obs)
+            state = obs_fn(obs)
             done = terminated or truncated
             ep_reward += float(reward)
             steps += 1
@@ -77,8 +84,9 @@ def load_training_curves(algo_name: str, seeds: list, threshold: float, window: 
     for seed in seeds:
         csv_path = f"results/logs/{algo_name}_seed{seed}.csv"
         if not os.path.exists(csv_path):
+            train_script = "scripts/train_qlearning.py" if algo_name == "q_learning" else "scripts/train_dqn.py"
             raise FileNotFoundError(
-                f"Falta {csv_path}. Ejecuta primero: python scripts/train_dqn.py"
+                f"Falta {csv_path}. Ejecuta primero: python {train_script}"
             )
         with open(csv_path, "r", encoding="utf-8") as f:
             reader = csv.DictReader(f)
@@ -115,6 +123,7 @@ def main():
     n_actions = int(env.action_space.n)
 
     summary_rows = []
+    curves_by_algo = {}
 
     # 1. Baseline aleatorio en las mismas condiciones
     rand_returns, rand_wins, rand_lens = evaluate_policy(
@@ -135,8 +144,53 @@ def main():
         "hardware": f"CPU ({platform.machine()}, {platform.system()})",
     })
 
-    # 2. Evaluación separada (epsilon=0) de DQN y Double DQN
-    curves_by_algo = {}
+    # 2. Evaluación separada (epsilon=0) de Q-Learning tabular
+    q_curves, q_times, q_effs, q_hw = load_training_curves(
+        "q_learning", seeds, threshold, window
+    )
+    curves_by_algo["Q-Learning"] = q_curves
+
+    q_returns, q_wins, q_lens = [], [], []
+    for seed in seeds:
+        model_path = f"results/models/q_learning_seed{seed}.pkl"
+        if not os.path.exists(model_path):
+            raise FileNotFoundError(
+                f"Falta {model_path}. Ejecuta primero: python scripts/train_qlearning.py"
+            )
+        agent = QLearningAgent(n_actions, cfg["q_learning"], seed=seed)
+        agent.load(model_path)
+
+        rets, ws, ls = evaluate_policy(
+            env,
+            agent=agent,
+            num_episodes=num_eval_eps,
+            eval_seed_base=10000,
+            obs_fn=discretize_obs,
+        )
+        q_returns.extend(rets)
+        q_wins.extend(ws)
+        q_lens.extend(ls)
+
+    valid_q_eff = [e for e in q_effs if e is not None]
+    if valid_q_eff:
+        q_eff_str = f"{np.mean(valid_q_eff):.1f} ({len(valid_q_eff)}/{len(seeds)} semillas)"
+    else:
+        q_eff_str = f"No alcanzado (>{cfg['q_learning']['num_episodes']})"
+
+    summary_rows.append({
+        "method": "Q-Learning",
+        "seeds": len(seeds),
+        "eval_episodes_total": len(q_returns),
+        "eval_return_mean": round(float(np.mean(q_returns)), 2),
+        "eval_return_std": round(float(np.std(q_returns)), 2),
+        "win_rate_pct": round(float(np.mean(q_wins) * 100.0), 1),
+        "mean_ep_steps": round(float(np.mean(q_lens)), 1),
+        "episodes_to_threshold": q_eff_str,
+        "train_time_sec_mean": round(float(np.mean(q_times)), 1) if q_times else 0.0,
+        "hardware": q_hw,
+    })
+
+    # 3. Evaluación separada (epsilon=0) de DQN y Double DQN
     for algo_name, label in [("dqn", "DQN"), ("double_dqn", "Double DQN")]:
         curves, times, efficiencies, hardware = load_training_curves(
             algo_name, seeds, threshold, window
@@ -160,7 +214,11 @@ def main():
             agent.q_net.eval()
 
             rets, ws, ls = evaluate_policy(
-                env, agent=agent, num_episodes=num_eval_eps, eval_seed_base=10000
+                env,
+                agent=agent,
+                num_episodes=num_eval_eps,
+                eval_seed_base=10000,
+                obs_fn=flatten_obs,
             )
             all_returns.extend(rets)
             all_wins.extend(ws)
@@ -224,9 +282,13 @@ def main():
         )
     print("=========================================================================\n")
 
-    # Figura 1 obligatoria: DQN + Double DQN + Baseline en el mismo plot
+    # Figura 1: Q-Learning + DQN + Double DQN + Baseline en el mismo plot
     plt.figure(figsize=(9, 5))
-    colors = {"DQN": "#1f77b4", "Double DQN": "#ff7f0e"}
+    colors = {
+        "Q-Learning": "#2ca02c",
+        "DQN": "#1f77b4",
+        "Double DQN": "#ff7f0e",
+    }
 
     for label, curves in curves_by_algo.items():
         min_len = min(len(c) for c in curves)
@@ -264,7 +326,7 @@ def main():
 
     plt.xlabel("Episodio de entrenamiento")
     plt.ylabel(f"Retorno por episodio (media móvil {window} ep)")
-    plt.title(f"Curvas de aprendizaje en Task2: DQN vs. Double DQN vs. Baseline (n={len(seeds)} semillas)")
+    plt.title(f"Curvas de aprendizaje en Task2: Q-Learning vs. DQN vs. Double DQN (n={len(seeds)} semillas)")
     plt.legend(loc="best")
     plt.grid(alpha=0.25)
     plt.tight_layout()
